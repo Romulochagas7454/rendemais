@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Química - Aprofundamento</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#064e3b,#065f46,#047857);
+      color:white;
+      padding:30px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .topo{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .topo h1{
+      font-size:45px;
+      color:#d1fae5;
+      margin-bottom:10px;
+    }
+
+    .topo p{
+      color:#bbf7d0;
+      font-size:20px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      padding:30px;
+      border-radius:25px;
+      margin-bottom:30px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .card h2{
+      color:#86efac;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      line-height:1.8;
+      color:#ecfdf5;
+      font-size:18px;
+    }
+
+    iframe{
+      width:100%;
+      height:450px;
+      border:none;
+      border-radius:20px;
+      margin-top:20px;
+    }
+
+    .questao{
+      margin-bottom:25px;
+    }
+
+    .questao h3{
+      color:#d1fae5;
+      margin-bottom:10px;
+    }
+
+    .alternativa{
+      display:block;
+      background:rgba(255,255,255,0.08);
+      padding:12px;
+      border-radius:12px;
+      margin-bottom:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .alternativa:hover{
+      background:rgba(74,222,128,0.2);
+    }
+
+    button{
+      width:100%;
+      padding:18px;
+      border:none;
+      border-radius:15px;
+      background:#22c55e;
+      color:white;
+      font-size:20px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#16a34a;
+    }
+
+    #resultado{
+      margin-top:20px;
+      text-align:center;
+      font-size:26px;
+      color:#86efac;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="topo">
+      <h1>Química - Aprofundamento</h1>
+      <p>Estrutura da matéria, átomos e ligações químicas</p>
+    </div>
+
+    <!-- TEXTO -->
+
+    <div class="card">
+
+      <h2>Estrutura da Matéria</h2>
+
+      <p>
+        A Química estuda a composição, estrutura e propriedades da matéria.
+        Toda matéria é formada por átomos, que são constituídos por prótons,
+        nêutrons e elétrons.
+      </p>
+
+      <br>
+
+      <p>
+        Os átomos podem se unir formando moléculas através de ligações químicas,
+        como ligação iônica, covalente e metálica. Essas interações determinam
+        as propriedades dos materiais.
+      </p>
+
+      <br>
+
+      <p>
+        A tabela periódica organiza os elementos químicos de acordo com suas
+        propriedades, número atômico e comportamento químico.
+      </p>
+
+    </div>
+
+    <!-- VÍDEO -->
+
+    <div class="card">
+
+      <h2>Vídeo Aula</h2>
+
+      <iframe src="https://www.youtube.com/embed/2aQ8c5Z6J8Q" allowfullscreen></iframe>
+
+    </div>
+
+    <!-- QUIZ -->
+
+    <div class="card">
+
+      <h2>Quiz de Química</h2>
+
+      <form id="quiz">
+
+        <div class="questao">
+          <h3>1. O que é um átomo?</h3>
+          <label class="alternativa"><input type="radio" name="q1" value="certo"> Unidade básica da matéria</label>
+          <label class="alternativa"><input type="radio" name="q1" value="errado"> Um planeta</label>
+        </div>
+
+        <div class="questao">
+          <h3>2. Prótons possuem carga:</h3>
+          <label class="alternativa"><input type="radio" name="q2" value="certo"> Positiva</label>
+          <label class="alternativa"><input type="radio" name="q2" value="errado"> Negativa</label>
+        </div>
+
+        <div class="questao">
+          <h3>3. Elétrons possuem carga:</h3>
+          <label class="alternativa"><input type="radio" name="q3" value="certo"> Negativa</label>
+          <label class="alternativa"><input type="radio" name="q3" value="errado"> Neutra</label>
+        </div>
+
+        <div class="questao">
+          <h3>4. A ligação iônica ocorre entre:</h3>
+          <label class="alternativa"><input type="radio" name="q4" value="certo"> Metais e ametais</label>
+          <label class="alternativa"><input type="radio" name="q4" value="errado"> Dois gases</label>
+        </div>
+
+        <div class="questao">
+          <h3>5. A tabela periódica organiza os elementos por:</h3>
+          <label class="alternativa"><input type="radio" name="q5" value="certo"> Número atômico</label>
+          <label class="alternativa"><input type="radio" name="q5" value="errado"> Cor</label>
+        </div>
+
+        <div class="questao">
+          <h3>6. Moléculas são formadas por:</h3>
+          <label class="alternativa"><input type="radio" name="q6" value="certo"> Átomos unidos</label>
+          <label class="alternativa"><input type="radio" name="q6" value="errado"> Energia pura</label>
+        </div>
+
+        <div class="questao">
+          <h3>7. A química estuda:</h3>
+          <label class="alternativa"><input type="radio" name="q7" value="certo"> Matéria e suas transformações</label>
+          <label class="alternativa"><input type="radio" name="q7" value="errado"> Apenas animais</label>
+        </div>
+
+        <button type="button" onclick="corrigirQuiz()">Finalizar Quiz</button>
+
+      </form>
+
+      <div id="resultado"></div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function corrigirQuiz(){
+
+      let pontos = 0;
+
+      const respostas = document.querySelectorAll('input[type="radio"]:checked');
+
+      respostas.forEach(r => {
+        if(r.value === "certo") pontos++;
+      });
+
+      document.getElementById("resultado").innerHTML =
+        `Você acertou ${pontos} de 7 questões!`;
+
+    }
+
+  </script>
+
+</body>
+</html>

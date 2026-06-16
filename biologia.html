@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Biologia - Aprofundamento</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#064e3b,#065f46,#047857);
+      color:white;
+      padding:30px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .topo{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .topo h1{
+      font-size:45px;
+      color:#d1fae5;
+      margin-bottom:10px;
+    }
+
+    .topo p{
+      color:#bbf7d0;
+      font-size:20px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      padding:30px;
+      border-radius:25px;
+      margin-bottom:30px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .card h2{
+      color:#86efac;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      line-height:1.8;
+      color:#ecfdf5;
+      font-size:18px;
+    }
+
+    iframe{
+      width:100%;
+      height:500px;
+      border:none;
+      border-radius:20px;
+      margin-top:20px;
+    }
+
+    .questao{
+      margin-bottom:30px;
+    }
+
+    .questao h3{
+      margin-bottom:15px;
+      color:#d1fae5;
+    }
+
+    .alternativa{
+      background:rgba(255,255,255,0.08);
+      padding:15px;
+      border-radius:12px;
+      margin-bottom:10px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .alternativa:hover{
+      background:rgba(74,222,128,0.2);
+    }
+
+    button{
+      width:100%;
+      padding:18px;
+      border:none;
+      border-radius:15px;
+      background:#22c55e;
+      color:white;
+      font-size:20px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#16a34a;
+    }
+
+    #resultado{
+      margin-top:25px;
+      text-align:center;
+      font-size:28px;
+      color:#86efac;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="topo">
+
+      <h1>Biologia - Aprofundamento</h1>
+
+      <p>Estude conteúdos avançados sobre genética e evolução</p>
+
+    </div>
+
+    <!-- TEXTO -->
+
+    <div class="card">
+
+      <h2>Genética e Evolução</h2>
+
+      <p>
+        A genética é a área da biologia responsável pelo estudo da hereditariedade,
+        analisando como as características são transmitidas de geração em geração.
+        Gregor Mendel foi considerado o pai da genética ao descobrir os princípios
+        básicos da transmissão genética através de experimentos com ervilhas.
+      </p>
+
+      <br>
+
+      <p>
+        Já a evolução biológica explica como os seres vivos mudam ao longo do tempo.
+        Charles Darwin propôs a teoria da seleção natural, afirmando que indivíduos
+        mais adaptados possuem maiores chances de sobrevivência e reprodução.
+      </p>
+
+      <br>
+
+      <p>
+        A combinação entre genética e evolução permite compreender biodiversidade,
+        mutações, adaptação das espécies e até doenças genéticas humanas.
+      </p>
+
+    </div>
+
+    <!-- VÍDEO -->
+
+    <div class="card">
+
+      <h2>Vídeo Aula</h2>
+
+      <iframe 
+        src="https://www.youtube.com/embed/8mKBH-5ILjc"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+    <!-- QUIZ -->
+
+    <div class="card">
+
+      <h2>Quiz de Biologia</h2>
+
+      <form id="quiz">
+
+        <!-- 1 -->
+        <div class="questao">
+          <h3>1. Quem é considerado o pai da genética?</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q1" value="certo"> Gregor Mendel
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q1" value="errado"> Charles Darwin
+          </label>
+        </div>
+
+        <!-- 2 -->
+        <div class="questao">
+          <h3>2. O DNA possui qual formato?</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q2" value="certo"> Dupla hélice
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q2" value="errado"> Linha reta
+          </label>
+        </div>
+
+        <!-- 3 -->
+        <div class="questao">
+          <h3>3. O que Darwin propôs?</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q3" value="certo"> Seleção natural
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q3" value="errado"> Lei da gravidade
+          </label>
+        </div>
+
+        <!-- 4 -->
+        <div class="questao">
+          <h3>4. Onde está localizado o material genético?</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q4" value="certo"> No núcleo celular
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q4" value="errado"> Na membrana
+          </label>
+        </div>
+
+        <!-- 5 -->
+        <div class="questao">
+          <h3>5. O que são mutações?</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q5" value="certo"> Alterações no DNA
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q5" value="errado"> Tipos de bactérias
+          </label>
+        </div>
+
+        <!-- 6 -->
+        <div class="questao">
+          <h3>6. A evolução ocorre ao longo de:</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q6" value="certo"> Muitas gerações
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q6" value="errado"> Algumas horas
+          </label>
+        </div>
+
+        <!-- 7 -->
+        <div class="questao">
+          <h3>7. A genética estuda:</h3>
+
+          <label class="alternativa">
+            <input type="radio" name="q7" value="certo"> Hereditariedade
+          </label>
+
+          <label class="alternativa">
+            <input type="radio" name="q7" value="errado"> Apenas animais
+          </label>
+        </div>
+
+        <button type="button" onclick="corrigirQuiz()">
+          Finalizar Quiz
+        </button>
+
+      </form>
+
+      <div id="resultado"></div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function corrigirQuiz(){
+
+      let pontos = 0;
+
+      const respostas = document.querySelectorAll('input[type="radio"]:checked');
+
+      respostas.forEach((resposta) => {
+
+        if(resposta.value === "certo"){
+          pontos++;
+        }
+
+      });
+
+      document.getElementById('resultado').innerHTML =
+        `Você acertou ${pontos} de 7 questões!`;
+
+    }
+
+  </script>
+
+</body>
+</html>

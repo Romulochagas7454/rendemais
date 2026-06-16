@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rende+ - Plataforma Educacional</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#031d14,#0b3d2e,#145c43);
+      min-height:100vh;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    header{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:bold;
+      color:#6dffcb;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#6dffcb;
+    }
+
+    .hero{
+      width:100%;
+      min-height:85vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 8%;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      max-width:550px;
+      animation: fadeLeft 1s ease;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      margin-bottom:20px;
+      line-height:1.1;
+    }
+
+    .hero-text h1 span{
+      color:#6dffcb;
+    }
+
+    .hero-text p{
+      color:#d6fff1;
+      font-size:18px;
+      margin-bottom:35px;
+      line-height:1.7;
+    }
+
+    .btn{
+      padding:15px 35px;
+      border:none;
+      border-radius:15px;
+      background: linear-gradient(135deg,#00d084,#00ffbf);
+      color:#003322;
+      font-size:17px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.4s;
+      box-shadow:0 0 25px rgba(0,255,180,0.3);
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+      box-shadow:0 0 35px rgba(0,255,180,0.5);
+    }
+
+    .hero-image{
+      animation: fadeRight 1s ease;
+    }
+
+    .hero-image img{
+      width:480px;
+      max-width:100%;
+      filter: drop-shadow(0 0 30px rgba(0,255,180,0.2));
+    }
+
+    .subjects{
+      width:100%;
+      padding:80px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:42px;
+      color:#6dffcb;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#d6fff1;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:25px;
+      padding:30px;
+      transition:0.4s;
+      backdrop-filter: blur(10px);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card::before{
+      content:'';
+      position:absolute;
+      width:150px;
+      height:150px;
+      background: rgba(0,255,180,0.08);
+      border-radius:50%;
+      top:-40px;
+      right:-40px;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:#6dffcb;
+      box-shadow:0 0 30px rgba(0,255,180,0.15);
+    }
+
+    .card h3{
+      color:#6dffcb;
+      margin-bottom:15px;
+      font-size:26px;
+    }
+
+    .card p{
+      color:#d6fff1;
+      line-height:1.6;
+      margin-bottom:20px;
+    }
+
+    .card button{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:12px;
+      background:#00d084;
+      color:#003322;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .card button:hover{
+      background:#00ffbf;
+    }
+
+    .lesson{
+      padding:80px 8%;
+      display:none;
+    }
+
+    .lesson-box{
+      background: rgba(255,255,255,0.06);
+      border-radius:25px;
+      padding:40px;
+      backdrop-filter: blur(12px);
+      border:1px solid rgba(255,255,255,0.1);
+    }
+
+    .lesson-box h2{
+      color:#6dffcb;
+      margin-bottom:20px;
+      font-size:40px;
+    }
+
+    .lesson-box p{
+      color:#d6fff1;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .lesson-box iframe{
+      width:100%;
+      height:450px;
+      border:none;
+      border-radius:20px;
+      margin-top:20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      color:#d6fff1;
+      border-top:1px solid rgba(255,255,255,0.1);
+      margin-top:50px;
+    }
+
+    @keyframes fadeLeft{
+      from{
+        opacity:0;
+        transform:translateX(-40px);
+      }
+      to{
+        opacity:1;
+        transform:translateX(0);
+      }
+    }
+
+    @keyframes fadeRight{
+      from{
+        opacity:0;
+        transform:translateX(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateX(0);
+      }
+    }
+
+    @media(max-width:900px){
+
+      .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:50px;
+      }
+
+      .hero-text h1{
+        font-size:45px;
+      }
+
+      .hero-image{
+        margin-top:40px;
+      }
+
+      .hero-image img{
+        width:350px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Rende+</div>
+
+    <nav>
+      <a href="rendimento.html">Rendimento</a>
+      <a href="aulas.html">Aulas</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>
+        Aprenda de forma
+        <span>inteligente</span>
+      </h1>
+
+      <p>
+        Plataforma educacional moderna para estudantes do ensino médio.
+        Assista aulas, pratique exercícios e evolua seus conhecimentos.
+      </p>
+
+      <button class="btn" onclick="scrollToSubjects()">
+        Começar Agora
+      </button>
+    </div>
+
+   <div class="hero-image">
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Chapéu de formatura">
+</div>
+
+  </section>
+
+  <!-- MATÉRIAS -->
+  <section class="subjects" id="subjects">
+
+    <div class="section-title">
+      <h2>Matérias Básicas</h2>
+      <p>Escolha uma matéria para iniciar seus estudos</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Matemática</h3>
+
+        <p>
+          Aprenda operações básicas, porcentagem,
+          equações e raciocínio lógico.
+        </p>
+
+        <button onclick="openLesson('matematica')">
+          Estudar
+        </button>
+      </div>
+
+      <div class="card">
+        <h3>Português</h3>
+
+        <p>
+          Desenvolva interpretação de texto,
+          gramática e redação.
+        </p>
+
+        <button onclick="openLesson('portugues')">
+          Estudar
+        </button>
+      </div>
+
+      <div class="card">
+        <h3>História</h3>
+
+        <p>
+          Conheça os principais acontecimentos
+          históricos do Brasil e do mundo.
+        </p>
+
+        <button onclick="openLesson('historia')">
+          Estudar
+        </button>
+      </div>
+
+      <div class="card">
+        <h3>Geografia</h3>
+
+        <p>
+          Conheça os principais conceitos da formação do planeta Terra e da sociedade.
+        </p>
+
+        <button onclick="openLesson('historia')">
+          Estudar
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AULA -->
+  <section class="lesson" id="lessonSection">
+
+    <div class="lesson-box">
+
+      <h2 id="lessonTitle"></h2>
+
+      <p id="lessonText"></p>
+
+      <iframe id="lessonVideo"
+        src=""
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Rende+ - Plataforma Educacional
+  </footer>
+
+  <script>
+
+    function scrollToSubjects(){
+      document.getElementById('subjects')
+      .scrollIntoView({
+        behavior:'smooth'
+      });
+    }
+
+    function openLesson(subject){
+
+      const section = document.getElementById('lessonSection');
+      const title = document.getElementById('lessonTitle');
+      const text = document.getElementById('lessonText');
+      const video = document.getElementById('lessonVideo');
+
+      section.style.display = 'block';
+
+      if(subject === 'matematica'){
+
+        title.innerHTML = 'Aula de Matemática';
+
+        text.innerHTML =
+        'Nesta aula você aprenderá conceitos básicos de matemática, incluindo operações fundamentais e resolução de problemas.';
+
+        video.src =
+        'https://www.youtube.com/embed/4M4KfA6f2j4';
+      }
+
+      if(subject === 'portugues'){
+
+        title.innerHTML = 'Aula de Português';
+
+        text.innerHTML =
+        'Aprenda interpretação textual, gramática e como melhorar sua escrita para provas e vestibulares.';
+
+        video.src =
+        'https://www.youtube.com/embed/W8jQJ9nY5xk';
+      }
+
+      if(subject === 'historia'){
+
+        title.innerHTML = 'Aula de História';
+
+        text.innerHTML =
+        'Conheça os principais acontecimentos históricos e entenda a evolução da sociedade ao longo do tempo.';
+
+        video.src =
+        'https://www.youtube.com/embed/5h4X1Y1fN4A';
+      }
+
+      if(subject === 'historia'){
+
+        title.innerHTML = 'Aula de História';
+
+        text.innerHTML =
+        'Conheça os principais acontecimentos históricos e entenda a evolução da sociedade ao longo do tempo.';
+
+        video.src =
+        'https://www.youtube.com/embed/5h4X1Y1fN4A';
+      }
+
+      section.scrollIntoView({
+        behavior:'smooth'
+      });
+    }
+
+  </script>
+
+</body>
+</html>

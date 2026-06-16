@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Verde Moderno</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background: linear-gradient(135deg,#021b14,#0b3d2e,#145c43);
+      position:relative;
+    }
+
+    /* Bolhas animadas */
+    .bubble{
+      position:absolute;
+      border-radius:50%;
+      background: rgba(0,255,170,0.08);
+      animation: float 12s infinite linear;
+      backdrop-filter: blur(2px);
+    }
+
+    .bubble:nth-child(1){
+      width:220px;
+      height:220px;
+      left:5%;
+      top:10%;
+      animation-duration:18s;
+    }
+
+    .bubble:nth-child(2){
+      width:120px;
+      height:120px;
+      right:12%;
+      top:15%;
+      animation-duration:10s;
+    }
+
+    .bubble:nth-child(3){
+      width:180px;
+      height:180px;
+      left:15%;
+      bottom:10%;
+      animation-duration:14s;
+    }
+
+    .bubble:nth-child(4){
+      width:90px;
+      height:90px;
+      right:20%;
+      bottom:15%;
+      animation-duration:9s;
+    }
+
+    @keyframes float{
+      0%{
+        transform: translateY(0px) rotate(0deg);
+      }
+      50%{
+        transform: translateY(-25px) rotate(180deg);
+      }
+      100%{
+        transform: translateY(0px) rotate(360deg);
+      }
+    }
+
+    .login-container{
+      width:400px;
+      padding:40px;
+      border-radius:25px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(15px);
+      border:1px solid rgba(255,255,255,0.15);
+      box-shadow:0 8px 40px rgba(0,0,0,0.4);
+      position:relative;
+      z-index:10;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform: translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .logo h1{
+      color:#d9fff3;
+      font-size:38px;
+      letter-spacing:2px;
+      margin-bottom:8px;
+    }
+
+    .logo p{
+      color:#b7e9d7;
+      font-size:14px;
+    }
+
+    .input-group{
+      position:relative;
+      margin-bottom:25px;
+    }
+
+    .input-group input{
+      width:100%;
+      padding:15px 18px;
+      border:none;
+      outline:none;
+      border-radius:14px;
+      background: rgba(255,255,255,0.1);
+      color:white;
+      font-size:15px;
+      transition:0.3s;
+      border:1px solid transparent;
+    }
+
+    .input-group input:focus{
+      border:1px solid #2dffb4;
+      background: rgba(255,255,255,0.15);
+      box-shadow:0 0 15px rgba(45,255,180,0.3);
+    }
+
+    .input-group label{
+      position:absolute;
+      left:18px;
+      top:15px;
+      color:#c7f7e6;
+      pointer-events:none;
+      transition:0.3s;
+    }
+
+    .input-group input:focus + label,
+    .input-group input:valid + label{
+      top:-10px;
+      left:12px;
+      background:#0b3d2e;
+      padding:0 8px;
+      font-size:12px;
+      border-radius:8px;
+      color:#2dffb4;
+    }
+
+    .remember{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:25px;
+      color:#d2fff1;
+      font-size:14px;
+    }
+
+    .remember a{
+      color:#7dffd1;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .remember a:hover{
+      color:white;
+    }
+
+    .btn-login{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:14px;
+      background: linear-gradient(135deg,#00d084,#00ffb3);
+      color:#003322;
+      font-size:16px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.4s;
+      box-shadow:0 0 20px rgba(0,255,170,0.3);
+    }
+
+    .btn-login:hover{
+      transform:translateY(-3px);
+      box-shadow:0 0 30px rgba(0,255,170,0.5);
+    }
+
+    .divider{
+      text-align:center;
+      margin:25px 0;
+      color:#b7e9d7;
+      position:relative;
+    }
+
+    .divider::before,
+    .divider::after{
+      content:'';
+      position:absolute;
+      width:35%;
+      height:1px;
+      background:rgba(255,255,255,0.2);
+      top:50%;
+    }
+
+    .divider::before{
+      left:0;
+    }
+
+    .divider::after{
+      right:0;
+    }
+
+    .social-login{
+      display:flex;
+      gap:15px;
+    }
+
+    .social-btn{
+      flex:1;
+      padding:12px;
+      border:none;
+      border-radius:12px;
+      background: rgba(255,255,255,0.08);
+      color:white;
+      cursor:pointer;
+      transition:0.3s;
+      border:1px solid rgba(255,255,255,0.1);
+    }
+
+    .social-btn:hover{
+      background: rgba(0,255,170,0.15);
+      transform:translateY(-2px);
+    }
+
+    .footer{
+      margin-top:25px;
+      text-align:center;
+      color:#c7f7e6;
+      font-size:14px;
+    }
+
+    .footer a{
+      color:#2dffb4;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .message{
+      margin-top:18px;
+      text-align:center;
+      color:#7dffd1;
+      font-weight:bold;
+      display:none;
+    }
+
+    @media(max-width:480px){
+      .login-container{
+        width:90%;
+        padding:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Bolhas -->
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+
+  <!-- Login -->
+  <div class="login-container">
+
+    <div class="logo">
+      <h1>Rende+</h1>
+      <p>Entre na sua conta</p>
+    </div>
+
+    <form id="loginForm">
+
+      <div class="input-group">
+        <input type="text" id="email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" required>
+        <label>Senha</label>
+      </div>
+
+      <div class="remember">
+        <label>
+          <input type="checkbox">
+          Lembrar-me
+        </label>
+
+        <a href="#">Esqueceu a senha?</a>
+      </div>
+
+      <button type="submit" class="btn-login">
+        Entrar
+      </button>
+
+      <div class="message" id="message">
+        Login realizado com sucesso!
+      </div>
+
+      <div class="divider">
+        ou continue com
+      </div>
+
+      <div class="social-login">
+        <button type="button" class="social-btn">
+          Google
+        </button>
+
+        <button type="button" class="social-btn">
+          GitHub
+        </button>
+      </div>
+
+      <div class="footer">
+        Não possui conta?
+        <a href="#">Criar Conta</a>
+      </div>
+
+    </form>
+
+  </div>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    const message = document.getElementById('message');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      window.location = "principal.html";
+
+      if(email && password){
+        message.style.display = 'block';
+
+        setTimeout(() => {
+          alert('Bem-vindo ao sistema!');
+        }, 800);
+      }
+    });
+  </script>
+
+</body>
+</html>

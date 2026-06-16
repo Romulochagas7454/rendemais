@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aula de Geografia - Climas do Brasil</title>
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef8f0;
+    color:#1b4332;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#2d6a4f,#40916c);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+section{
+    background:#ffffff;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(45,106,79,0.15);
+    border-left:6px solid #40916c;
+}
+
+h2{
+    color:#2d6a4f;
+    margin-bottom:15px;
+}
+
+.video-container{
+    position:relative;
+    overflow:hidden;
+    width:100%;
+    padding-top:56.25%;
+    border-radius:12px;
+}
+
+.video-container iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+
+.question{
+    background:#f4fff6;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border:1px solid #d8f3dc;
+}
+
+.question p{
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#1b4332;
+}
+
+label{
+    display:block;
+    margin:8px 0;
+    cursor:pointer;
+}
+
+input[type="radio"]{
+    accent-color:#2d6a4f;
+}
+
+button{
+    background:#2d6a4f;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1b4332;
+    transform:translateY(-2px);
+}
+
+#resultado{
+    margin-top:20px;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+    background:#d8f3dc;
+}
+
+footer{
+    background:#2d6a4f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Geografia: Climas do Brasil</h1>
+    <p>Vídeo-aula, aprofundamento teórico e quiz avaliativo</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Vídeo-aula</h2>
+
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/Y4I7j4h4v8I"
+                title="Vídeo Aula Geografia"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section>
+        <h2>Texto de Aprofundamento</h2>
+
+        <p>
+            O Brasil apresenta uma grande diversidade climática devido à sua extensão territorial,
+            posição geográfica e características do relevo. Entre os principais tipos climáticos
+            encontrados no país estão o clima Equatorial, Tropical, Semiárido, Tropical de Altitude,
+            Tropical Atlântico e Subtropical.
+        </p>
+
+        <br>
+
+        <p>
+            O clima Equatorial predomina na região Amazônica, caracterizando-se por temperaturas
+            elevadas e alta umidade durante todo o ano. Já o clima Semiárido, comum no Sertão
+            Nordestino, apresenta chuvas escassas e irregulares.
+        </p>
+
+        <br>
+
+        <p>
+            O clima Tropical é o mais abrangente do território brasileiro, com duas estações bem
+            definidas: uma chuvosa e outra seca. No Sul do país, o clima Subtropical apresenta
+            temperaturas mais baixas e ocorrência de geadas durante o inverno.
+        </p>
+
+        <br>
+
+        <p>
+            Compreender os diferentes climas é fundamental para analisar a distribuição da vegetação,
+            das atividades econômicas e da ocupação humana no território brasileiro.
+        </p>
+    </section>
+
+    <section>
+        <h2>Quiz de Geografia</h2>
+
+        <form id="quiz">
+
+            <div class="question">
+                <p>1. Qual clima predomina na Amazônia?</p>
+                <label><input type="radio" name="q1" value="a"> Subtropical</label>
+                <label><input type="radio" name="q1" value="b"> Semiárido</label>
+                <label><input type="radio" name="q1" value="c"> Equatorial</label>
+            </div>
+
+            <div class="question">
+                <p>2. O clima Semiárido é caracterizado por:</p>
+                <label><input type="radio" name="q2" value="a"> Chuvas abundantes</label>
+                <label><input type="radio" name="q2" value="b"> Baixa pluviosidade</label>
+                <label><input type="radio" name="q2" value="c"> Neve frequente</label>
+            </div>
+
+            <div class="question">
+                <p>3. Qual região apresenta clima Subtropical?</p>
+                <label><input type="radio" name="q3" value="a"> Sul</label>
+                <label><input type="radio" name="q3" value="b"> Norte</label>
+                <label><input type="radio" name="q3" value="c"> Nordeste</label>
+            </div>
+
+            <div class="question">
+                <p>4. O clima Tropical possui:</p>
+                <label><input type="radio" name="q4" value="a"> Duas estações bem definidas</label>
+                <label><input type="radio" name="q4" value="b"> Apenas inverno</label>
+                <label><input type="radio" name="q4" value="c"> Temperaturas negativas constantes</label>
+            </div>
+
+            <div class="question">
+                <p>5. Qual fator influencia os climas brasileiros?</p>
+                <label><input type="radio" name="q5" value="a"> Extensão territorial</label>
+                <label><input type="radio" name="q5" value="b"> Apenas altitude</label>
+                <label><input type="radio" name="q5" value="c"> Apenas vegetação</label>
+            </div>
+
+            <div class="question">
+                <p>6. Em qual clima as temperaturas permanecem elevadas o ano inteiro?</p>
+                <label><input type="radio" name="q6" value="a"> Equatorial</label>
+                <label><input type="radio" name="q6" value="b"> Subtropical</label>
+                <label><input type="radio" name="q6" value="c"> Polar</label>
+            </div>
+
+            <div class="question">
+                <p>7. O estudo dos climas ajuda a compreender:</p>
+                <label><input type="radio" name="q7" value="a"> Apenas os rios</label>
+                <label><input type="radio" name="q7" value="b"> A distribuição da vegetação e ocupação humana</label>
+                <label><input type="radio" name="q7" value="c"> Somente a economia</label>
+            </div>
+
+            <button type="button" onclick="corrigirQuiz()">
+                Corrigir Quiz
+            </button>
+
+            <div id="resultado"></div>
+
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    <p>Plataforma Educacional de Geografia</p>
+</footer>
+
+<script>
+function corrigirQuiz(){
+
+    const respostas = {
+        q1: "c",
+        q2: "b",
+        q3: "a",
+        q4: "a",
+        q5: "a",
+        q6: "a",
+        q7: "b"
+    };
+
+    let pontos = 0;
+
+    for(let questao in respostas){
+        const respostaUsuario = document.querySelector(
+            `input[name="${questao}"]:checked`
+        );
+
+        if(respostaUsuario &&
+           respostaUsuario.value === respostas[questao]){
+            pontos++;
+        }
+    }
+
+    const resultado = document.getElementById("resultado");
+
+    resultado.innerHTML =
+        `Você acertou <strong>${pontos}</strong> de 7 questões.`;
+
+    if(pontos >= 6){
+        resultado.style.color = "green";
+    }else if(pontos >= 4){
+        resultado.style.color = "orange";
+    }else{
+        resultado.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>

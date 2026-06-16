@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolha uma Matéria</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background: linear-gradient(135deg, #064e3b, #065f46, #047857);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px;
+      color:white;
+    }
+
+    .container{
+      width:100%;
+      max-width:1200px;
+      background: rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:25px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:15px;
+      font-size:42px;
+      color:#d1fae5;
+    }
+
+    p{
+      text-align:center;
+      margin-bottom:35px;
+      color:#bbf7d0;
+      font-size:18px;
+    }
+
+    .materias{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.08);
+      padding:30px 20px;
+      border-radius:20px;
+      text-align:center;
+      cursor:pointer;
+      transition:0.3s;
+      border:2px solid transparent;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      background: rgba(255,255,255,0.15);
+      border:2px solid #4ade80;
+      box-shadow:0 0 15px rgba(74,222,128,0.5);
+    }
+
+    .card h2{
+      color:#ecfdf5;
+      font-size:22px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Selecione uma Matéria</h1>
+
+    <p>Cada matéria abrirá uma página diferente</p>
+
+    <div class="materias">
+
+      <!-- BIOLOGIA -->
+      <div class="card" onclick="window.location.href='biologia.html'">
+        <h2>Biologia</h2>
+      </div>
+
+      <!-- FÍSICA -->
+      <div class="card" onclick="window.location.href='fisica.html'">
+        <h2>Física</h2>
+      </div>
+
+      <!-- QUÍMICA -->
+      <div class="card" onclick="window.location.href='quimica.html'">
+        <h2>Química</h2>
+      </div>
+
+      <!-- MATEMÁTICA -->
+      <div class="card" onclick="window.location.href='matematica.html'">
+        <h2>Matemática</h2>
+      </div>
+
+      <!-- PORTUGUÊS -->
+      <div class="card" onclick="window.location.href='portugues.html'">
+        <h2>Português</h2>
+      </div>
+
+      <!-- HISTÓRIA -->
+      <div class="card" onclick="window.location.href='historia.html'">
+        <h2>História</h2>
+      </div>
+
+      <!-- GEOGRAFIA -->
+      <div class="card" onclick="window.location.href='geografia.html'">
+        <h2>Geografia</h2>
+      </div>
+
+      <!-- INGLÊS -->
+      <div class="card" onclick="window.location.href='ingles.html'">
+        <h2>Inglês</h2>
+      </div>
+
+      <!-- ESPANHOL -->
+      <div class="card" onclick="window.location.href='espanhol.html'">
+        <h2>Espanhol</h2>
+      </div>
+
+      <!-- FILOSOFIA -->
+      <div class="card" onclick="window.location.href='filosofia.html'">
+        <h2>Filosofia</h2>
+      </div>
+
+      <!-- SOCIOLOGIA -->
+      <div class="card" onclick="window.location.href='sociologia.html'">
+        <h2>Sociologia</h2>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

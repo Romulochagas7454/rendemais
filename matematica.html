@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemática Aprofundada</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0b3d2e, #1f7a5a);
+      color: #eafff4;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #9fffcf;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px;
+      background: rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: #d4ffe9;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #7dffbf;
+    }
+
+    .quiz-question {
+      margin-bottom: 15px;
+    }
+
+    button {
+      background: #1dbf73;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #149a5c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+      margin-top: 20px;
+    }
+
+    .formula {
+      font-weight: bold;
+      color: #b6ffd9;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Matemática Aprofundada</h1>
+  <p>Explore conceitos, lógica e resolva desafios matemáticos</p>
+</header>
+
+<nav>
+  <a href="#conteudo">Conteúdo</a>
+  <a href="#video">Vídeo</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<section id="conteudo">
+
+  <div class="card">
+    <h2>Funções</h2>
+    <p>
+      Funções representam relações entre dois conjuntos. Uma função <span class="formula">f(x)</span> associa cada entrada a uma única saída.
+    </p>
+    <p>
+      Exemplo: <span class="formula">f(x) = 2x + 3</span> transforma valores de x em resultados lineares.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Equações do 2º Grau</h2>
+    <p>
+      Uma equação quadrática tem a forma:
+      <span class="formula">ax² + bx + c = 0</span>
+    </p>
+    <p>
+      Sua solução pode ser encontrada pela fórmula de Bhaskara:
+      <span class="formula">x = (-b ± √(b² - 4ac)) / 2a</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Geometria Analítica</h2>
+    <p>
+      Estuda figuras usando coordenadas. A distância entre dois pontos é dada por:
+      <span class="formula">d = √((x2-x1)² + (y2-y1)²)</span>
+    </p>
+  </div>
+
+</section>
+
+<section id="video">
+  <div class="card">
+    <h2>Vídeo Explicativo</h2>
+    <iframe src="https://www.youtube.com/watch?v=4I5O-ooX3xI"
+      title="Matemática Aprofundada"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="card">
+    <h2>Quiz de Matemática (7 questões)</h2>
+
+    <div class="quiz-question">
+      <p>1. O que é uma função?</p>
+      <input type="radio" name="q1" value="1"> Relação entre entrada e saída<br>
+      <input type="radio" name="q1" value="0"> Apenas números aleatórios<br>
+      <input type="radio" name="q1" value="0"> Um gráfico sem sentido
+    </div>
+
+    <div class="quiz-question">
+      <p>2. Fórmula de Bhaskara resolve:</p>
+      <input type="radio" name="q2" value="1"> Equações do 2º grau<br>
+      <input type="radio" name="q2" value="0"> Funções lineares<br>
+      <input type="radio" name="q2" value="0"> Matrizes
+    </div>
+
+    <div class="quiz-question">
+      <p>3. Fórmula de Bhaskara é:</p>
+      <input type="radio" name="q3" value="1"> (-b ± √(b² - 4ac)) / 2a<br>
+      <input type="radio" name="q3" value="0"> ax + b<br>
+      <input type="radio" name="q3" value="0"> a² + b²
+    </div>
+
+    <div class="quiz-question">
+      <p>4. O gráfico de uma função linear é:</p>
+      <input type="radio" name="q4" value="1"> Uma reta<br>
+      <input type="radio" name="q4" value="0"> Um círculo<br>
+      <input type="radio" name="q4" value="0"> Um triângulo
+    </div>
+
+    <div class="quiz-question">
+      <p>5. A distância entre pontos usa:</p>
+      <input type="radio" name="q5" value="1"> Teorema de Pitágoras<br>
+      <input type="radio" name="q5" value="0"> Regra de três<br>
+      <input type="radio" name="q5" value="0"> Derivada
+    </div>
+
+    <div class="quiz-question">
+      <p>6. O valor de x em função pode ser chamado de:</p>
+      <input type="radio" name="q6" value="1"> Variável independente<br>
+      <input type="radio" name="q6" value="0"> Constante fixa<br>
+      <input type="radio" name="q6" value="0"> Resultado final
+    </div>
+
+    <div class="quiz-question">
+      <p>7. Função quadrática tem forma:</p>
+      <input type="radio" name="q7" value="1"> ax² + bx + c<br>
+      <input type="radio" name="q7" value="0"> ax + b<br>
+      <input type="radio" name="q7" value="0"> a + b + c
+    </div>
+
+    <button onclick="verResultado()">Ver resultado</button>
+    <p id="resultado"></p>
+
+  </div>
+</section>
+
+<footer>
+  <p>Matemática Interativa © 2026</p>
+</footer>
+
+<script>
+function verResultado() {
+  let score = 0;
+
+  for (let i = 1; i <= 7; i++) {
+    let respostas = document.getElementsByName("q" + i);
+    for (let r of respostas) {
+      if (r.checked) {
+        score += parseInt(r.value);
+      }
+    }
+  }
+
+  document.getElementById("resultado").innerHTML =
+    "Você acertou " + score + " de 7 questões!";
+}
+</script>
+
+</body>
+</html>
